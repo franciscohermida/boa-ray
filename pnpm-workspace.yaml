@@ -1,0 +1,5 @@
+packages:
+  - packages/*
+# protobufjs (from onnxruntime-web) has a postinstall that only prints a version notice
+allowBuilds:
+  protobufjs: false

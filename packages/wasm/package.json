@@ -1,0 +1,33 @@
+{
+  "name": "@boxofapps/ray-wasm",
+  "private": true,
+  "type": "module",
+  "description": "boa-ray in the browser: a progressive, interactive renderer of .vrscene files in Web Workers, and Open Image Denoise's network for its frames",
+  "exports": {
+    ".": "./src/index.ts",
+    "./denoise": "./src/denoise.ts",
+    "./bindings": "./src/wasm/boa_ray_wasm.js",
+    "./models/*": "./src/wasm/*"
+  },
+  "scripts": {
+    "build": "node build-wasm.ts && node build-denoiser.ts && node build-licences.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "onnxruntime-web": "1.30.0"
+  },
+  "peerDependenciesMeta": {
+    "onnxruntime-web": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@webgpu/types": "0.1.74",
+    "onnxruntime-web": "1.30.0",
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "oidn-webgpu": "0.7.0"
+  }
+}

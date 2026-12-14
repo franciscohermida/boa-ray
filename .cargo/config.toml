@@ -1,0 +1,4 @@
+# WebAssembly SIMD (128-bit) for the browser's build: glam's vectors and matrices use it when it is on, and every
+# current browser runs it (Chrome 91, Firefox 89, Safari 16.4)
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

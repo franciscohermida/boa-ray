@@ -1,0 +1,23 @@
+[package]
+name = "boa-ray-cli"
+description = "The boa-ray command: render and inspect .vrscene files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "boa-ray"
+path = "src/main.rs"
+
+[dependencies]
+boa-ray-vrscene.workspace = true
+boa-ray-import.workspace = true
+boa-ray-cpu.workspace = true
+boa-ray-gpu.workspace = true
+boa-ray-denoise.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+exr.workspace = true
+png.workspace = true
+serde_json.workspace = true
+

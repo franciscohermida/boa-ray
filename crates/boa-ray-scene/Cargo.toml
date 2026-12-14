@@ -1,0 +1,10 @@
+[package]
+name = "boa-ray-scene"
+description = "boa-ray's renderer-neutral scene: meshes, instances, materials, lights, camera"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+boa-ray-shade.workspace = true
+glam.workspace = true

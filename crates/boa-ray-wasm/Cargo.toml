@@ -1,0 +1,21 @@
+[package]
+name = "boa-ray-wasm"
+description = "boa-ray in the browser: WebAssembly bindings for rendering a .vrscene"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+boa-ray-vrscene.workspace = true
+boa-ray-import.workspace = true
+boa-ray-scene.workspace = true
+boa-ray-cpu.workspace = true
+boa-ray-gpu.workspace = true
+glam.workspace = true
+# Pinned to the installed wasm-bindgen-cli; the two must match exactly
+wasm-bindgen = "=0.2.129"
+wasm-bindgen-futures = "0.4"

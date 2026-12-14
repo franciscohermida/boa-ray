@@ -1,0 +1,20 @@
+{
+  "name": "@boxofapps/ray-three",
+  "private": true,
+  "type": "module",
+  "description": "A three.js scene as boa-ray's input (.vrscene text and its bitmaps), for @boxofapps/ray-wasm's BoaRayRenderer",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "type-check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "three": ">=0.186.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "three": "0.187.0",
+    "typescript": "~6.0.3"
+  }
+}

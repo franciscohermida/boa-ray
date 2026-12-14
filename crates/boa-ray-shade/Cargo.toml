@@ -1,0 +1,10 @@
+[package]
+name = "boa-ray-shade"
+description = "boa-ray's shading maths: materials, microfacets, Fresnel, sampling. no_std, so the GPU backend can compile it too"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+glam.workspace = true
+libm = "0.2"

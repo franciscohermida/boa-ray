@@ -1,0 +1,7 @@
+# Build output
+/target/
+node_modules/
+dist/
+*.wasm
+# wasm-bindgen output and the denoiser's models (packages/wasm/build-wasm.ts, build-denoiser.ts)
+/packages/wasm/src/wasm/

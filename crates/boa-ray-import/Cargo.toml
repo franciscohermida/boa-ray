@@ -1,0 +1,13 @@
+[package]
+name = "boa-ray-import"
+description = "Translates V-Ray scenes (.vrscene plugins) into boa-ray's scene"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+boa-ray-scene.workspace = true
+boa-ray-shade.workspace = true
+boa-ray-vrscene.workspace = true
+glam.workspace = true
+image.workspace = true

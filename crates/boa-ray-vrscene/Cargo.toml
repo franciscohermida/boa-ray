@@ -1,0 +1,12 @@
+[package]
+name = "boa-ray-vrscene"
+description = "Reads V-Ray .vrscene files: the text format, its hex and zlib-compressed lists, and repeated plugin blocks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+flate2.workspace = true
+indexmap.workspace = true
+thiserror.workspace = true
